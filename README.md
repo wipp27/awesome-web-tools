@@ -44,6 +44,7 @@ A curated list of genuinely useful, free tools that run entirely in the browser.
 - [Fetchlify Barcode Generator](https://fetchlify.com/tools/barcode-generator) — barcodes in various formats
 - [Fetchlify Text Translator](https://fetchlify.com/tools/text-translator) — translate between 100+ languages
 - [Fetchlify Word Counter](https://fetchlify.com/tools/text-size-calculator) — character, word and sentence counts
+- [Text Tool Shed](https://texttoolshed.com/) - Count words, check readability, compare drafts and clean pasted text directly in the browser.
 - [Fetchlify Meta Description Generator](https://fetchlify.com/tools/meta-description-generator) — SEO meta descriptions for pages
 
 ## Contributing
