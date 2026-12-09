@@ -38,6 +38,7 @@ A curated list of genuinely useful, free tools that run entirely in the browser.
 - [Fetchlify Video Converter](https://fetchlify.com/tools/video-converter) — convert between MP4, WebM, AVI
 - [Fetchlify Audio Converter](https://fetchlify.com/tools/audio-converter) — convert between MP3, WAV, OGG
 - [Fetchlify Background Remover](https://fetchlify.com/tools/image-background-remover) — remove image backgrounds online
+- [Photo Tool Shed](https://phototoolshed.com/) — resize, crop, and convert photos locally without sign-up
 
 ## Utility
 - [Fetchlify QR Code Generator](https://fetchlify.com/tools/qr-generator) — create custom QR codes
