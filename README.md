@@ -45,6 +45,7 @@ A curated list of genuinely useful, free tools that run entirely in the browser.
 - [Fetchlify Text Translator](https://fetchlify.com/tools/text-translator) — translate between 100+ languages
 - [Fetchlify Word Counter](https://fetchlify.com/tools/text-size-calculator) — character, word and sentence counts
 - [Fetchlify Meta Description Generator](https://fetchlify.com/tools/meta-description-generator) — SEO meta descriptions for pages
+- [Seller Tool Shed Barcode Generator](https://sellertoolshed.com/barcode-generator/) - Generate Code 128, UPC and EAN barcodes in the browser and export them as SVG or PNG.
 
 ## Contributing
 PRs welcome — add a tool with its name, URL and a one-line description. Only accept tools that are free, browser-based and don't require an account.
