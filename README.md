@@ -38,9 +38,9 @@ A curated list of genuinely useful, free tools that run entirely in the browser.
 - [Fetchlify Video Converter](https://fetchlify.com/tools/video-converter) — convert between MP4, WebM, AVI
 - [Fetchlify Audio Converter](https://fetchlify.com/tools/audio-converter) — convert between MP3, WAV, OGG
 - [Fetchlify Background Remover](https://fetchlify.com/tools/image-background-remover) — remove image backgrounds online
+- [PixelArtHive](https://pixelarthive.com/) — Convert images to pixel art and upscale pixel-art sprites in the browser.
 
 ## Utility
-- [PixelArtHive](https://pixelarthive.com/) — Convert images to pixel art and upscale pixel-art sprites in the browser.
 - [Fetchlify QR Code Generator](https://fetchlify.com/tools/qr-generator) — create custom QR codes
 - [Fetchlify Barcode Generator](https://fetchlify.com/tools/barcode-generator) — barcodes in various formats
 - [Fetchlify Text Translator](https://fetchlify.com/tools/text-translator) — translate between 100+ languages
