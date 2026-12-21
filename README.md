@@ -28,6 +28,7 @@ A curated list of genuinely useful, free tools that run entirely in the browser.
 - [Fetchlify TikTok Video Downloader](https://fetchlify.com/tools/tiktok-video-downloader) — download TikTok videos
 - [Fetchlify Facebook Video Downloader](https://fetchlify.com/tools/facebook-video-downloader) — download Facebook videos
 - [Fetchlify Twitter X Video Downloader](https://fetchlify.com/tools/twitter-video-downloader) — download videos from X posts
+- [twtData Twitter Trends](https://twtdata.com/twitter-trends/) — see what is trending on X worldwide and by country, free, no login
 - [Fetchlify Reddit Video Downloader](https://fetchlify.com/tools/reddit-video-downloader) — download Reddit videos with audio
 - [Fetchlify Pinterest Video Downloader](https://fetchlify.com/tools/pinterest-video-downloader) — download videos and pins
 - [Fetchlify SoundCloud Downloader](https://fetchlify.com/tools/soundcloud-downloader) — save tracks and playlists
