@@ -10,15 +10,15 @@ A curated list of genuinely useful, free tools that run entirely in the browser.
 - [Utility](#utility)
 
 ## AI Text Tools
-- [Fetchlify AI Humanizer](https://fetchlify.com/tools/ai-humanizer) — make AI text from ChatGPT, Gemini or Claude sound human
+- [Fetchlify AI Humanizer](https://fetchlify.com/tools/ai-humanizer) — make AI text from ChatGPT, Gemini, Claude sound human
 - [Fetchlify Article Writer](https://fetchlify.com/tools/article-writer) — generate full articles from a topic
 - [Fetchlify Paraphraser](https://fetchlify.com/tools/paraphraser) — rewrite any text in 6 languages
-- [Fetchlify Text Summarizer](https://fetchlify.com/tools/text-summarizer) — summarize long articles into key points
+- [Fetchlify Text Summarizer](https://fetchlify.com/tools/text-summarizer) — summarize long articles instantly
 
 ## YouTube Tools
-- [Fetchlify YouTube Title Generator](https://fetchlify.com/tools/youtube-title-generator) — generate catchy titles for your videos
-- [Fetchlify YouTube Description Generator](https://fetchlify.com/tools/youtube-description-generator) — SEO-optimized video descriptions
-- [Fetchlify YouTube Hashtag Generator](https://fetchlify.com/tools/youtube-hashtag-generator) — hashtags for your video
+- [Fetchlify YouTube Title Generator](https://fetchlify.com/tools/youtube-title-generator) — generate clickable titles
+- [Fetchlify YouTube Description Generator](https://fetchlify.com/tools/youtube-description-generator) — SEO-ready video descriptions
+- [Fetchlify YouTube Hashtag Generator](https://fetchlify.com/tools/youtube-hashtag-generator) — hashtags that rank
 - [Fetchlify YouTube Summarizer](https://fetchlify.com/tools/youtube-summarizer) — AI summaries of any YouTube video
 - [Fetchlify YouTube Money Calculator](https://fetchlify.com/tools/youtube-money-calculator) — estimate channel earnings
 - [Fetchlify YouTube Channel Analytics](https://fetchlify.com/tools/youtube-channel-analytics) — analyze any channel's performance
@@ -45,6 +45,7 @@ A curated list of genuinely useful, free tools that run entirely in the browser.
 - [Fetchlify Text Translator](https://fetchlify.com/tools/text-translator) — translate between 100+ languages
 - [Fetchlify Word Counter](https://fetchlify.com/tools/text-size-calculator) — character, word and sentence counts
 - [Fetchlify Meta Description Generator](https://fetchlify.com/tools/meta-description-generator) — SEO meta descriptions for pages
+- [FreeWebApp](https://freewebapp.pages.dev/) — free browser-based PDF, image, office and developer tools, no sign-up; integrated tools process files on-device
 
 ## Contributing
-PRs welcome — add a tool with its name, URL and a one-line description. Only accept tools that are free, browser-based and don't require an account.
+PRs welcome — add a tool with its name, URL and a one-line description. Only accept tools that are free to use without signup.
