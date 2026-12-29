@@ -34,6 +34,7 @@ A curated list of genuinely useful, free tools that run entirely in the browser.
 - [Fetchlify Dailymotion Video Downloader](https://fetchlify.com/tools/dailymotion-video-downloader) — download Dailymotion videos
 
 ## File & Image Tools
+- [LobbyClip](https://www.lobbyclip.com/) — free two-photo layout previews and PNG downloads; separate video generation is paid.
 - [Fetchlify Image Converter](https://fetchlify.com/tools/image-converter) — convert between PNG, JPG, WebP, BMP, SVG
 - [Fetchlify Video Converter](https://fetchlify.com/tools/video-converter) — convert between MP4, WebM, AVI
 - [Fetchlify Audio Converter](https://fetchlify.com/tools/audio-converter) — convert between MP3, WAV, OGG
